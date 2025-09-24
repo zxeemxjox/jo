@@ -1,0 +1,3 @@
+date	size'/'remotesize	flags(request:Update,Range state:File response:Modified,Chunked,gZipped)	statuscode	status ('servermsg')	MIME	Etag|Date	URL	localfile	(from URL)
+18:03:28	99/99	---M-Z	200	added ('OK')	text/plain	etag:%224ca90a0f2e1f77522498baa4003d19fb%22	https://joww77.framer.website/robots.txt		(from )
+18:03:29	699035/699035	---M-Z	200	added ('OK')	text/html	etag:%2250a389fe0c28ff9cec8cdf44c24c6d91%22	https://joww77.framer.website/	/Volumes/jo/zxeem/joww77.framer.website/index.html	(from )
